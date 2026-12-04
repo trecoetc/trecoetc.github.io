@@ -2259,38 +2259,6 @@ section > *:last-child{
 <style>
 a.weekly-item{color:inherit;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}a.weekly-item:hover{transform:translateY(-3px);box-shadow:0 5px 0 var(--ink)}a.weekly-item:focus-visible{outline:3px solid var(--ink);outline-offset:5px}@media(prefers-reduced-motion:reduce){a.weekly-item{transition:none}a.weekly-item:hover{transform:none}}
 </style>
-<style id="treco-section-01-refresh">
-/* Seção 01 — composição editorial assimétrica */
-.cutting-mat{background-color:#064c37!important}
-.about-editorial{background:var(--cream,#fff1c9)!important;color:var(--ink,#10100e);padding:clamp(44px,7vw,88px) 5vw!important;overflow:hidden}
-.editorial-layout{display:grid;grid-template-columns:minmax(150px,.34fr) minmax(0,1.66fr);gap:clamp(26px,5vw,76px);max-width:1320px;margin:clamp(28px,4vw,54px) auto 0}
-.editorial-side{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;min-height:510px;border-right:2px solid var(--ink);padding:4px clamp(18px,2vw,30px) 8px 0}
-.editorial-index,.editorial-note{font:700 11px/1.35 "DM Mono",monospace;letter-spacing:.06em}
-.editorial-asterisk{font:900 clamp(120px,18vw,260px)/.72 "Helvetica",Arial,sans-serif;color:var(--red,#e53e24);letter-spacing:-.12em;transform:rotate(-9deg);margin-left:-.08em}
-.editorial-note{max-width:150px;color:var(--red,#e53e24)}
-.editorial-main{min-width:0;display:flex;flex-direction:column;justify-content:space-between}
-.editorial-overline{display:flex;justify-content:space-between;gap:16px;padding:5px 0 14px;border-bottom:2px solid var(--ink);font:700 10px/1.2 "DM Mono",monospace;letter-spacing:.06em}
-.editorial-title{margin:clamp(30px,5vw,64px) 0 clamp(36px,5vw,66px);max-width:1050px;font:900 clamp(48px,8.3vw,116px)/.91 "Helvetica",Arial,sans-serif;letter-spacing:-.075em;text-transform:uppercase}
-.editorial-question{color:var(--red,#e53e24)}
-.editorial-dot{color:var(--red,#e53e24)}
-.editorial-footer{display:flex;align-items:center;gap:clamp(18px,3vw,40px);border-top:2px solid var(--ink);padding-top:18px}
-.editorial-arrow{flex:0 0 auto;display:grid;place-items:center;width:clamp(52px,6vw,78px);aspect-ratio:1;border-radius:50%;background:var(--pink,#ff67a0);border:2px solid var(--ink);font:700 36px/1 "Helvetica",Arial,sans-serif;transform:rotate(-12deg)}
-.editorial-footer p{margin:0;max-width:650px;font:700 clamp(17px,2.1vw,27px)/1.15 "DM Mono",monospace}
-.editorial-footer em{font-style:normal;color:var(--red,#e53e24)}
-@media(max-width:700px){
- .about-editorial{padding:38px 20px 50px!important}
- .editorial-layout{grid-template-columns:1fr;gap:24px;margin-top:26px}
- .editorial-side{min-height:0;display:grid;grid-template-columns:1fr auto;align-items:center;border-right:0;border-bottom:2px solid var(--ink);padding:0 0 14px}
- .editorial-index{font-size:9px}
- .editorial-asterisk{font-size:94px;grid-column:2;grid-row:1/3}
- .editorial-note{font-size:9px;max-width:none;grid-column:1}
- .editorial-overline{font-size:8px;gap:8px}
- .editorial-title{font-size:clamp(43px,12vw,72px);line-height:.94;margin:30px 0 38px}
- .editorial-footer{gap:14px;padding-top:14px}
- .editorial-arrow{width:48px;font-size:27px}
- .editorial-footer p{font-size:14px;line-height:1.25}
-}
-</style>
 </head>
 <body>
 <nav class="nav">
@@ -2319,22 +2287,12 @@ a.weekly-item{color:inherit;text-decoration:none;transition:transform .15s ease,
   </div>
 </div>
 
-<section class="manifesto manifesto-poster about-editorial" id="sobre">
+<section class="manifesto manifesto-poster" id="sobre">
  <div class="section-id">01 / sobre esse treco</div>
- <div class="editorial-layout">
-  <div class="editorial-side">
-   <span class="editorial-index">ESTÚDIO<br>CRIATIVO<br>INDEPENDENTE</span>
-   <span class="editorial-asterisk" aria-hidden="true">&amp;</span>
-   <span class="editorial-note">PENSAR É O COMEÇO.<br>FAZER É ONDE A COISA PEGA.</span>
-  </div>
-  <div class="editorial-main">
-   <div class="editorial-overline"><span>UM POUCO SOBRE A GENTE</span><span>DESDE O PRIMEIRO “E SE...?”</span></div>
-   <h2 class="editorial-title">Gostamos de <span class="editorial-question">perguntas difíceis</span> e ideias que dão um pouquinho mais de trabalho<span class="editorial-dot">.</span></h2>
-   <div class="editorial-footer">
-    <span class="editorial-arrow" aria-hidden="true">↘</span>
-    <p>Sinta-se em casa no nosso estúdio criativo <em>(só não repare na bagunça).</em></p>
-   </div>
-  </div>
+ <div class="about-poster">
+  <h2 class="about-title"><span>IDEIA DE GAVETA</span></h2>
+  <div class="about-eyes">VIRA COISA DE VERDADE.</div>
+  <div class="about-copy">A treco&amp;etc existe para transformar ideias guardadas dentro da gaveta em coisas com valor de verdade. Nós experimentamos, testamos, inventamos, misturamos e, principalmente, fazemos acontecer aquilo que você não sabe como pôr em prática.</div>
  </div>
 </section>
 
