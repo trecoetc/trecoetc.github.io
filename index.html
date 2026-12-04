@@ -2253,6 +2253,77 @@ section > *:last-child{
 <style>
 a.weekly-item{color:inherit;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}a.weekly-item:hover{transform:translateY(-3px);box-shadow:0 5px 0 var(--ink)}a.weekly-item:focus-visible{outline:3px solid var(--ink);outline-offset:5px}@media(prefers-reduced-motion:reduce){a.weekly-item{transition:none}a.weekly-item:hover{transform:none}}
 </style>
+
+<style id="treco-preview-adjustments">
+/* PRÉVIA: somente fundo da home + composição da seção 01 */
+.cutting-mat{background-color:#064c37!important}
+.cutting-mat{
+ background-image:
+  linear-gradient(rgba(255,241,201,.30) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(255,241,201,.30) 1px,transparent 1px),
+  linear-gradient(rgba(255,241,201,.11) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(255,241,201,.11) 1px,transparent 1px)!important;
+}
+.house-section{
+ background:var(--red)!important;color:var(--ink);
+ padding:clamp(58px,8vw,112px) 5vw!important;
+ min-height:0!important;overflow:hidden;
+}
+.house-section>.section-id{color:var(--cream)!important;position:relative;z-index:2}
+.house-stage{position:relative;max-width:1180px;margin:clamp(35px,6vw,78px) auto 0;padding:0 5vw 20px}
+.house-shape{
+ position:relative;isolation:isolate;
+ min-height:650px;
+ display:flex;align-items:center;justify-content:center;
+ padding:clamp(95px,12vw,160px) clamp(28px,7vw,100px) 65px;
+ background:var(--yellow);
+ clip-path:polygon(50% 0,100% 31%,100% 100%,0 100%,0 31%);
+ filter:drop-shadow(12px 14px 0 var(--ink));
+}
+.house-content{width:min(900px,100%);text-align:center;margin-top:5%}
+.house-kicker{
+ display:inline-block;background:var(--cream);border:2px solid var(--ink);
+ padding:8px 13px;font:700 11px/1.2 "DM Mono",monospace;
+ letter-spacing:.08em;text-transform:uppercase;transform:rotate(-2deg);
+}
+.house-title{
+ margin:28px 0 32px;font:900 clamp(55px,9vw,128px)/.83 "Helvetica",Arial,sans-serif;
+ letter-spacing:-.075em;text-transform:uppercase;color:var(--red);
+}
+.house-period{color:var(--ink)}
+.house-copy{
+ max-width:760px;margin:0 auto;background:var(--cream);
+ border:2px solid var(--ink);box-shadow:8px 9px 0 var(--ink);
+ padding:clamp(20px,3vw,36px);
+ font:clamp(14px,1.45vw,19px)/1.55 "DM Mono",monospace;
+ text-align:left;
+}
+.house-stamp{
+ position:absolute;right:0;bottom:0;z-index:3;
+ width:118px;aspect-ratio:1;border-radius:50%;
+ display:grid;place-content:center;text-align:center;
+ background:var(--pink);border:3px solid var(--ink);
+ box-shadow:6px 7px 0 var(--ink);
+ font:900 16px/1 "Helvetica",Arial,sans-serif;
+ transform:rotate(10deg);
+}
+@media(max-width:700px){
+ .house-section{padding:48px 18px 65px!important}
+ .house-stage{margin-top:38px;padding:0 0 35px}
+ .house-shape{
+  min-height:520px;
+  padding:105px 20px 45px;
+  clip-path:polygon(50% 0,100% 25%,100% 100%,0 100%,0 25%);
+ }
+ .house-content{margin-top:5%}
+ .house-kicker{font-size:9px}
+ .house-title{font-size:clamp(43px,12vw,68px);line-height:.87;margin:25px 0}
+ .house-copy{font-size:13px;line-height:1.5;padding:18px}
+ .house-stamp{width:88px;font-size:12px;right:-3px;bottom:0}
+}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none!important}}
+</style>
+
 </head>
 <body>
 <nav class="nav">
@@ -2281,12 +2352,17 @@ a.weekly-item{color:inherit;text-decoration:none;transition:transform .15s ease,
   </div>
 </div>
 
-<section class="manifesto manifesto-poster" id="sobre">
+<section class="manifesto manifesto-poster house-section" id="sobre">
  <div class="section-id">01 / sobre esse treco</div>
- <div class="about-poster">
-  <h2 class="about-title"><span>PARA VER O MUNDO</span></h2>
-  <div class="about-eyes">COM OUTROS OLHOS.</div>
-  <div class="about-copy">A treco&amp;etc existe para transformar ideias guardadas dentro da gaveta em coisas com valor de verdade. Nós experimentamos, testamos, inventamos, misturamos e, principalmente, fazemos acontecer aquilo que você não sabe como pôr em prática.</div>
+ <div class="house-stage">
+  <div class="house-shape">
+   <div class="house-content">
+    <span class="house-kicker">ENTRE, A CASA É SUA</span>
+    <h2 class="house-title">BEM-VINDO À CASA DAS SUAS IDEIAS<span class="house-period">.</span></h2>
+    <div class="house-copy">A treco&amp;etc existe para transformar ideias guardadas dentro da gaveta em coisas com valor de verdade. Nós experimentamos, testamos, inventamos, misturamos e, principalmente, fazemos acontecer aquilo que você não sabe como pôr em prática.</div>
+   </div>
+  </div>
+  <span class="house-stamp" aria-hidden="true">PODE<br>ENTRAR! ↘</span>
  </div>
 </section>
 
